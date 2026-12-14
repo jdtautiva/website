@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/website/teaching/";
           },
-        },{id: "post-profesor-unab-expone-sobre-impacto-del-clima-en-el-turismo",
+        },{id: "post-quot-la-recuperación-se-sentirá-cuando-haya-más-trabajo-y-los-ingresos-rindan-más-quot",
+        
+          title: '&quot;La recuperación se sentirá cuando haya más trabajo y los ingresos rindan más&quot;... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "Gobierno de Boric incumplió por tercer año consecutivo la meta de balance estructural y el gobierno de Kast ha hecho esfuerzos por contener ese gasto, dice Francisco Castañeda, de la UCEN.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://lunmas.cl/la-recuperacion-se-sentira-cuando-haya-mas-trabajo-y-los-ingresos-rindan-mas/", "_blank");
+          
+        },
+      },{id: "post-profesor-unab-expone-sobre-impacto-del-clima-en-el-turismo",
         
           title: 'Profesor UNAB expone sobre impacto del clima en el turismo <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
