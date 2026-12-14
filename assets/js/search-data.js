@@ -55,6 +55,17 @@ ninja.data = [{
             window.open("https://lunmas.cl/la-recuperacion-se-sentira-cuando-haya-mas-trabajo-y-los-ingresos-rindan-mas/", "_blank");
           
         },
+      },{id: "post-youtube",
+        
+          title: '- YouTube <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://www.youtube.com/watch?v=vhyIds9JUh0", "_blank");
+          
+        },
       },{id: "post-profesor-unab-expone-sobre-impacto-del-clima-en-el-turismo",
         
           title: 'Profesor UNAB expone sobre impacto del clima en el turismo <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
