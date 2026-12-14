@@ -12,7 +12,7 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Academic portfolio of Julián Díaz Tautiva, PhD.
 footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: business economics, economics of innovation, economics of entrepreneurship, climate change, economist # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -125,6 +125,11 @@ external_sources:
     posts:
       - url: https://lunmas.cl/la-recuperacion-se-sentira-cuando-haya-mas-trabajo-y-los-ingresos-rindan-mas/
         published_date: 2026-11-26
+
+  - name: Buenas Costumbres Prime
+    posts:
+      - url: https://www.youtube.com/watch?v=vhyIds9JUh0
+        published_date: 2026-11-12
       
   - name: FEN UNAB Post
     posts:
