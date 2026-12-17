@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/website/teaching/";
           },
-        },{id: "post-quot-la-recuperación-se-sentirá-cuando-haya-más-trabajo-y-los-ingresos-rindan-más-quot",
+        },{id: "post-director-ing-negocios-internacionales-cuenta-su-vida-académica",
+        
+          title: 'Director Ing. Negocios Internacionales cuenta su vida académica <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "Julián Díaz dijo que &quot;Ingeniería de Negocios Internacionales UNAB es la carrera para aquellos quienes ven en el mundo su futuro profesional&quot;.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://noticias.unab.cl/conoce-a-tu-profe-julian-diaz-ingenieria-en-negocios-internacionales-es-la-carrera-para-aquellos-quienes-ven-en-el-mundo-su-futuro-profesional/", "_blank");
+          
+        },
+      },{id: "post-quot-la-recuperación-se-sentirá-cuando-haya-más-trabajo-y-los-ingresos-rindan-más-quot",
         
           title: '&quot;La recuperación se sentirá cuando haya más trabajo y los ingresos rindan más&quot;... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
