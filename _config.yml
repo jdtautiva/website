@@ -121,6 +121,11 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 external_sources:
+  - name: UNAB
+    posts:
+      - url: https://noticias.unab.cl/conoce-a-tu-profe-julian-diaz-ingenieria-en-negocios-internacionales-es-la-carrera-para-aquellos-quienes-ven-en-el-mundo-su-futuro-profesional/
+        published_date: 2026-12-09
+
   - name: LUNMAS Noticia
     posts:
       - url: https://lunmas.cl/la-recuperacion-se-sentira-cuando-haya-mas-trabajo-y-los-ingresos-rindan-mas/
